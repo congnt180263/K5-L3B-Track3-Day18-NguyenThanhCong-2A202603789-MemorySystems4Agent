@@ -5,7 +5,7 @@
 - Họ và tên: Nguyễn Thành Công (vui lòng kiểm tra lại họ tên có dấu nếu cần)
 - MSSV: `2A202603789`
 - Link repo: `https://github.com/congnt180263/K5-L3B-Track3-Day18-NguyenThanhCong-2A202603789-MemorySystems4Agent`
-- Commit nền trước khi nộp: `fab9df1` *(cập nhật hash commit mới nhất ngay sau khi commit bài làm trước khi push)*
+- Commit nền trước khi nộp: ` 2fa508e` *(cập nhật hash commit mới nhất ngay sau khi commit bài làm trước khi push)*
 - Môi trường thực tế: Python `3.14.6` trên Windows (`.venv`), chỉ cài đặt dependency offline từ `lab/config/requirements.txt` (`python-dotenv==1.0.1`, `tabulate==0.9.0`, `pytest==8.4.2`).
 - Lệnh cài đặt và kiểm chứng từ root repo:
 
